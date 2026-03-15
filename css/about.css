@@ -1,0 +1,51 @@
+body{
+    background-color: #c9b59c;
+}
+figure #pic{
+    display: flex;
+    margin-bottom: 35px;
+}
+#pic img{
+    width: 30%;
+    height: auto;
+}
+figure #pic2{
+    display: flex;
+    margin-bottom: 35px;
+}
+#pic2 img{
+    width: 30%;
+    height: auto;
+}
+figure #pic3{
+    display: flex;
+    margin-bottom: 35px;
+}
+#pic3 img{
+    width: 30%;
+    height: auto;
+}
+figure #pic4{
+    display: flex;
+    margin-bottom: 35px;
+}
+#pic4 img{
+    width: 30%;
+    height: auto;
+}
+figure #pic5{
+    display: flex;
+    margin-bottom: 35px;
+}
+#pic5 img{
+    width: 30%;
+    height: auto;
+}
+figure #pic6{
+    display: flex;
+    margin-bottom: 35px;
+} 
+#pic6 img{
+    width: 30%;
+    height: auto;
+}

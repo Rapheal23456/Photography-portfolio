@@ -1,0 +1,61 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+section{
+    background-color:grey;
+}
+section #form{
+    justify-self: center;
+    justify-items: center;
+}
+section #form form input{
+      height: 40px;
+      font-size: large;
+      margin-bottom: 70px;
+      display: block;
+}
+#form form label{
+    color: black;
+    display: block;
+    text-align: center;
+    font-size: larger;
+}
+section #form button {
+    background-color: rgb(189, 144, 231);
+     margin-left: 46%;
+     font-size: larger;
+}
+#form form select{
+    background-color: #d9c;
+}
+#form button:hover{
+color: brown;
+}
+section #form{
+    background-image: url("../img/OIP\ \(5\).jpg");
+    background-size: cover;
+    background-attachment: fixed;
+    width: 40%;
+}
+section #form form #s1{
+    margin-bottom: 35px;
+}
+@media screen and (max-width:800px){
+     section #form form label{
+        font-size: 24px;
+    }
+     section #form form input{
+        height: 30px;
+        justify-self: center;
+    }
+     section #form form{
+        margin-bottom: 36px;
+        align-content: center;
+    }
+    section #form button{
+        font-size: x-large;
+        margin-left: 37%;
+    }
+}

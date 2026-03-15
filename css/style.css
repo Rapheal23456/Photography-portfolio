@@ -1,0 +1,103 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header #nav-bar ol{
+    display: flex;
+    list-style: none;
+}
+header #nav-bar ol li a{
+    text-decoration: none;
+    color: white;
+    font-size: 29px;
+    padding-left: 100px;
+}
+header #nav-bar{
+    padding-left: 200px;
+}
+header{
+    background-color:#d9cfc7;
+    display: flex;
+}
+header #logo img{
+    width: 90px;
+    height: auto;
+}
+header #nav-bar ol li a:hover{
+    color: #f9f8f6;
+}
+#content{
+    background-image: url("../img/images.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+}
+#content ul li{
+    padding-bottom: 70px;
+    font-size: 25px;
+    color: #c9b59c;
+    list-style: none;
+}
+#display {
+    background-color: grey;
+}
+#display #foot{
+     width: 50%;
+      display: flex;
+      margin-top: 40px
+}
+#display #foot #box2{
+    margin-left: 800px;
+    background-color: white;
+    padding: 40px;
+    border-radius: 15px;
+}
+#display #foot #box1{
+    background-color: white;
+    padding: 40px;
+    border-radius: 15px;
+    margin-left: 25px;
+}
+@media screen and (max-width:800px){
+    header{
+        display: block;
+    }
+    header #nav-bar{
+         padding-left: 0;
+    }
+    header #nav-bar ol{
+     display: block;
+    }
+    header #nav-bar ol li{
+          padding-left: 0;
+          font-size: 21px;
+          padding-bottom: 15px;
+    }
+    header #nav-bar ol li a{
+         padding-left: 0;
+    }
+    #content ul li{
+        padding-bottom: 100px;
+    }
+    #display p{
+        font-size: 28px;
+    }
+    #display #foot{
+        display: block;
+        margin-top: 0;
+        font-size: 25px;
+    }
+    #display #foot #box2{
+    margin-left: 18px;
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    }
+#display #foot #box1{
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    margin-left: 18px;
+    margin-bottom: 30px;
+}
+}
